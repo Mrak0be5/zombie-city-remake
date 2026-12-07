@@ -1,0 +1,19 @@
+{
+  "name": "Zombie City Master — Undead Siege",
+  "short_name": "Zombie City",
+  "description": "Lead a 39-card undead horde across 60 tactical isometric city stages.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141821",
+  "theme_color": "#141821",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%23141821'/%3E%3Ccircle cx='96' cy='84' r='54' fill='%2384cc16'/%3E%3Ccircle cx='75' cy='78' r='12.5' fill='%23141821'/%3E%3Ccircle cx='117' cy='78' r='12.5' fill='%23141821'/%3E%3Cpath d='M69 117h54v21H69z' fill='%2384cc16'/%3E%3Cpath d='M78 126h9v15h-9zm15 0h9v15h-9zm15 0h9v15h-9z' fill='%23141821'/%3E%3C/svg%3E",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
