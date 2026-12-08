@@ -1,7 +1,7 @@
 // Zombie City Master — lightweight offline asset Service Worker
 // Cache-first for immutable models/*.glb, portraits/*.webp, levels/*.json, hashed assets/*
 // Stale-while-revalidate for index.html / navigation shells
-const CACHE_NAME = 'zcm-pwa-v11-4';
+const CACHE_NAME = 'zcm-pwa-v11-5';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
