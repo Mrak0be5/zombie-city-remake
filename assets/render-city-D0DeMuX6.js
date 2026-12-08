@@ -1,4 +1,4 @@
-import{a7 as Ie,a8 as q,h as Pe,a9 as Re,m as Ce,a as Ae,al as Le,aa as _e,l as De,D as de,ab as J,t as j,n as oe,S as pe,o as Be,M as h,ad as ie,x as S,ae as We,c as L,am as Ee,y as _,E as X,A as H,B as Fe,T as me,af as Ye,an as Q,ag as we,ah as ue,w as Z,J as E,ac as fe,X as Oe,ak as U,ao as ge}from"./vendor-three-Br1QaXXM.js";import{M as Xe,c as ye,g as qe,s as He,a as ne}from"./render-preview-CML_Rr18.js";import"./game-data-CC0BNIbB.js";import"./vendor-meshopt-ByX8vB1A.js";const Ze=`
+import{a7 as Ie,a8 as q,h as Pe,a9 as Re,m as Ce,a as Ae,al as Le,aa as _e,l as De,D as de,ab as J,t as j,n as oe,S as pe,o as Be,M as h,ad as ie,x as S,ae as We,c as L,am as Ee,y as _,E as X,A as H,B as Fe,T as me,af as Ye,an as Q,ag as we,ah as ue,w as Z,J as E,ac as fe,X as Oe,ak as U,ao as ge}from"./vendor-three-UieKvewm.js";import{M as Xe,c as ye,g as qe,s as He,a as ne}from"./render-preview-DQHwfqnk.js";import"./game-data-CC0BNIbB.js";import"./vendor-meshopt-ByX8vB1A.js";const Ze=`
   varying vec3 vDir;
   void main() {
     vDir = normalize(position);
