@@ -109,6 +109,10 @@ import{k as yt,b as T,D as Jt,l as cs,a as It,P as Ts,m as ls,n as Is,S as hs,o 
     float zcmFac = ${o};
     float zcmFacMask = zcmFresnel * ( 0.16 + 0.84 * smoothstep( 0.12, 0.56, zcmWorldN.y ) ) * zcmHighlightGuard;
     if ( zcmFac > 0.25 ) {
+      // Рядовые зомби (0.26…0.5): кожа темнее на 6–18 % с разбросом по юнитам и тусклый контур —
+      // орда читается массой; яркий контур (0.9) остаётся у танков, плевунов и некромантов
+      float zcmRank = 1.0 - step( 0.6, zcmFac );
+      outgoingLight *= 1.0 - zcmRank * ( 0.62 - zcmFac ) * 0.5;
       outgoingLight += vec3( 0.36, 1.0, 0.56 ) * zcmFacMask * ( 0.30 * zcmFac );
     } else if ( zcmFac < -0.25 ) {
       outgoingLight += vec3( 1.0, 0.34, 0.22 ) * zcmFacMask * ( 0.32 * ( -zcmFac ) );
